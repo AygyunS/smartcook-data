@@ -1,6 +1,6 @@
 {
   "week": "2026-W28",
-  "generated_at": "2026-07-11T18:05:08+00:00",
+  "generated_at": "2026-07-11T20:20:34+00:00",
   "servings": 4,
   "plans": [
     {
@@ -8,31 +8,1551 @@
       "label": "Смесено меню, 4 порции",
       "type": "mixed",
       "servings": 4,
-      "total_est_cost_bgn": 81.92,
-      "total_est_cost_eur": 41.89,
+      "total_est_cost_bgn": 104.48,
+      "total_est_cost_eur": 53.42,
       "days": [
         {
           "day": "понеделник",
           "recipe": {
-            "title": "Свински врат със сладка царевица и картофи",
-            "time_minutes": 45,
-            "est_cost_bgn": 21.35,
-            "est_cost_eur": 10.92,
+            "title": "Печено пилешко бутче с картофи и лимон",
+            "time_minutes": 50,
+            "est_cost_bgn": 6.4,
+            "est_cost_eur": 3.27,
             "ingredients": [
               {
-                "name": "Свински врат древна суро-сушен с карамелена коричка",
+                "name": "Пилешко бутче с кожа, маринован",
+                "quantity": 1.2,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0593",
+                "est_price_bgn": 4.44,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Картофи български, преси",
+                "quantity": 1.0,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.76,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лимони",
+                "quantity": 2.0,
+                "unit": "бр",
+                "promo_product_id": "kaufland-2026w28-0094",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 200.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.72,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 0.1,
+                "unit": "л",
+                "promo_product_id": null,
+                "est_price_bgn": 0.38,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.05,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 0.5,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.05,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нарежете картофите на кубчета и лука на полумесечи",
+              "Разпределете картофите и луковите в тава, поръсете със сол и черен пипер",
+              "Поставете маринованото пилешко бутче върху картофите, изцедете лимонния сок отгоре",
+              "Поръсете с олио и печете на 200°C за 40-45 минути до злато-кафяв цвят",
+              "Сервирайте топло, директно от тавата"
+            ],
+            "image_query": "roasted chicken thighs with potatoes and lemon",
+            "image_url": "https://live.staticflickr.com/3077/2884278567_b1554a8918_b.jpg"
+          }
+        },
+        {
+          "day": "вторник",
+          "recipe": {
+            "title": "Свинско филе със сухозаквасени чушки и пюре от кайсии",
+            "time_minutes": 45,
+            "est_cost_bgn": 22.27,
+            "est_cost_eur": 11.39,
+            "ingredients": [
+              {
+                "name": "Филе Елена от свинско контрафиле сухо 30 дни",
                 "quantity": 0.6,
                 "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0612",
-                "est_price_bgn": 16.77,
+                "promo_product_id": "kaufland-2026w28-0027",
+                "est_price_bgn": 14.07,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Червени чушки",
+                "quantity": 0.8,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0106",
+                "est_price_bgn": 3.58,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Кайсии",
+                "quantity": 0.5,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0053",
+                "est_price_bgn": 1.42,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Картофи българско",
+                "quantity": 0.8,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.61,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 0.3,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 1.09,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Масло краве",
+                "quantity": 40.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 1.2,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Сол и черен пипер",
+                "quantity": 1.0,
+                "unit": "щипка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.3,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Свинското филе нарежи на тънки парчета, посипи със сол и пипер, оставей да почине 15 минути.",
+              "Картофите нарежи на четвъртинки, обвали ги в малко масло с пресяно брашно, пекли в тава при 200°C до полусиров.",
+              "В отделна тигла, луковица нарезана наситно и чушки режем на пръски, запържваме в масло 10 минути докато размекнат.",
+              "Добавяме кайсии нарязани на половинки към чушките, варим 5-7 минути, сътираме частично до пюре-подобна консистенция.",
+              "На горещ гриль или в тава с масло запържваме свинското филе по 3-4 минути от всяка страна до хубав картонен цвят.",
+              "Слагаме запечените картофи в тавата, наливаме съса от чушки-кайсии около тях, печем още 8-10 минути до пълна готовност.",
+              "Сервираме топло с пюрето от чушки-кайсии отстрани и свежо мляко от лимон по желание."
+            ],
+            "image_query": "roasted pork fillet with red peppers and apricot sauce, roasted potatoes",
+            "image_url": null
+          }
+        },
+        {
+          "day": "сряда",
+          "recipe": {
+            "title": "Скумрия на грил с черни маслини и краставици",
+            "time_minutes": 35,
+            "est_cost_bgn": 8.89,
+            "est_cost_eur": 4.55,
+            "ingredients": [
+              {
+                "name": "Скумрия пресна",
+                "quantity": 800.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0468",
+                "est_price_bgn": 3.99,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Черни маслини Мамут",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0665",
+                "est_price_bgn": 1.05,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Краставици",
+                "quantity": 400.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0055",
+                "est_price_bgn": 1.29,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лимон",
+                "quantity": 1.0,
+                "unit": "бр",
+                "promo_product_id": "kaufland-2026w28-0094",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 100.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.36,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Масло слънчогледово",
+                "quantity": 3.0,
+                "unit": "с.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 1.15,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Сол и черен пипер",
+                "quantity": 1.0,
+                "unit": "щипка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.3,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Магданоз свежо",
+                "quantity": 0.5,
+                "unit": "връзка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.75,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Почисти скумрията, отстрани вътрешностите, измий и изсуши хубаво",
+              "Намажи с масло, посоли и поперси. Нареди лимонови филийки вътре",
+              "Гриллирай 12-15 минути (или печи в съд при 200°С) докато месото се отделя лесно от костите",
+              "Натули маслините в малки парчета, краставиците нареди тънко, лука нарязай дребно. Приготви салата с маслини, краставици, лук и лимонов сок",
+              "Сервирай горещата риба със свежата салата и магданоз по върху"
+            ],
+            "image_query": "grilled mackerel with olives and cucumber salad",
+            "image_url": null
+          }
+        },
+        {
+          "day": "четвъртък",
+          "recipe": {
+            "title": "Свински врат с гарнитура от тиквички и картофи",
+            "time_minutes": 75,
+            "est_cost_bgn": 17.96,
+            "est_cost_eur": 9.18,
+            "ingredients": [
+              {
+                "name": "Свински врат с кост, нарязан",
+                "quantity": 1.2,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0595",
+                "est_price_bgn": 10.07,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Тиквички",
+                "quantity": 0.6,
+                "unit": "кг",
+                "promo_product_id": "billa-2026w28-0046",
+                "est_price_bgn": 0.88,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Картофи българични",
+                "quantity": 0.8,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.61,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 2.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 1.45,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Чесън",
+                "quantity": 4.0,
+                "unit": "разтвор",
+                "promo_product_id": null,
+                "est_price_bgn": 0.5,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Домати консерва",
+                "quantity": 400.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 3.0,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 3.0,
+                "unit": "с.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.95,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Сол и черен пипер",
+                "quantity": 1.0,
+                "unit": "по вкус",
+                "promo_product_id": null,
+                "est_price_bgn": 0.5,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нарежи картофите на кубчета, тиквичките на полумесеци, лука ситно. Загрей олиото в голям съд (гювеч или тиган), сложи месото да се нажарква 5-7 минути до оцветяване.",
+              "Добави лука, чесъна и доматите, наблъскай на напред. Посоли, попипери. Задуши 10-15 минути.",
+              "Добави картофите и тиквичките, размесай добре. Покрий с капак, намали огъня на средно-нисък и готви 45-50 минути докато всичко омекне и месото е мекане.",
+              "Провери сол и подправки преди сервиране. При желание украси с пресни листа магданоз. Подходящо е с горещ хляб и кисело мляко."
+            ],
+            "image_query": "pork shoulder stew with potatoes and zucchini Bulgarian",
+            "image_url": null
+          }
+        },
+        {
+          "day": "петък",
+          "recipe": {
+            "title": "Мусака със свежо говеждо и бешамелна сметана",
+            "time_minutes": 75,
+            "est_cost_bgn": 16.5,
+            "est_cost_eur": 8.44,
+            "ingredients": [
+              {
+                "name": "Кайма Принцеса охладена",
+                "quantity": 2.0,
+                "unit": "опаковка",
+                "promo_product_id": "billa-2026w28-0056",
+                "est_price_bgn": 5.04,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Картофи български, преси",
+                "quantity": 1.2,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.91,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Домати на клонка",
+                "quantity": 0.6,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0092",
+                "est_price_bgn": 1.16,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 0.3,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 1.09,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Прясно мляко",
+                "quantity": 0.5,
+                "unit": "л",
+                "promo_product_id": null,
+                "est_price_bgn": 1.6,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Яйца",
+                "quantity": 3.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 1.35,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Масло краве",
+                "quantity": 50.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 1.6,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Брашно пшенично",
+                "quantity": 40.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.07,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Кашкавал натурален",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 3.0,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 100.0,
+                "unit": "мл",
+                "promo_product_id": null,
+                "est_price_bgn": 0.38,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол и черен пипер",
+                "quantity": 1.0,
+                "unit": "щипка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.3,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нарежи картофите на тънки кръгчета. Обвържи лука и нарязания на кубчета. Задави доматите.",
+              "В голяма тава нагрей маслото, пропусни лука, добави каймата и печи 8-10 минути. Добави доматите, сол, пипер и оставя да варе 15 минути.",
+              "За бешамелната: топи масло, замеси брашно, постепенно добави млякото, разбивайки до гладкост. Добави 2 яйца и половин кашкавала, смесва добре.",
+              "Слагай редица картофи на дъното на масло маслена тава, застлана с хартия за печене. Налей половината месна смес, след това отново картофи.",
+              "Излей бешамелната по равно и посипи с останалия кашкавал. Печи при 200°C 45-50 минути до хубаво золисто.",
+              "Остави 10 минути преди нарязване, за да се направи."
+            ],
+            "image_query": "moussaka layered meat potato béchamel baked",
+            "image_url": null
+          }
+        },
+        {
+          "day": "събота",
+          "recipe": {
+            "title": "Пилешка супа с лапша и зеленчуци",
+            "time_minutes": 45,
+            "est_cost_bgn": 3.33,
+            "est_cost_eur": 1.7,
+            "ingredients": [
+              {
+                "name": "Пилешки дробчета",
+                "quantity": 0.5,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0666",
+                "est_price_bgn": 0.73,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Набор за супа пилешки",
+                "quantity": 0.3,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0667",
+                "est_price_bgn": 0.58,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Картофи",
+                "quantity": 0.4,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.3,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 0.15,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.54,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Черни домати",
+                "quantity": 0.2,
+                "unit": "кг",
+                "promo_product_id": null,
+                "est_price_bgn": 0.47,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Микс бейби салатки с рапунцел",
+                "quantity": 0.15,
+                "unit": "опаковка",
+                "promo_product_id": "kaufland-2026w28-0058",
+                "est_price_bgn": 0.35,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Макаронени изделия лапша",
+                "quantity": 0.15,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0528",
+                "est_price_bgn": 0.26,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.05,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 0.5,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.05,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Измийте пилешките дробчета и наборът за супа. Нарежете картофите на кубчета, а лука на ситно.",
+              "Сложете месото в голям тенджер с 2 литра вода и го поставете да се вари на средна температура около 30 минути до омекване.",
+              "Добавете картофите и луковицата, варете 10 минути. После добавете нарязаните домати и бейби салатите.",
+              "За 5 минути до края добавете лапшата и проверете солта и пипера. Варете докато лапшата омекне.",
+              "Сложете на порции в дълбоки чинии и поръсете със свеж магданоз. Сервирайте горяща."
+            ],
+            "image_query": "bulgarian chicken and noodle soup with fresh vegetables",
+            "image_url": null
+          }
+        },
+        {
+          "day": "неделя",
+          "recipe": {
+            "title": "Печена риба лаврак с тиквички, домати и маслини",
+            "time_minutes": 40,
+            "est_cost_bgn": 29.13,
+            "est_cost_eur": 14.89,
+            "ingredients": [
+              {
+                "name": "Лаврак изчистен, преснен",
+                "quantity": 1.2,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0649",
+                "est_price_bgn": 23.99,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Тиквички",
+                "quantity": 400.0,
+                "unit": "г",
+                "promo_product_id": "billa-2026w28-0046",
+                "est_price_bgn": 0.59,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Домати на клонка",
+                "quantity": 500.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0092",
+                "est_price_bgn": 0.97,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Черни маслини Каламата без костилка",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0657",
+                "est_price_bgn": 1.32,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лимон",
+                "quantity": 1.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 0.5,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.54,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Магданоз връзка",
+                "quantity": 0.5,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 0.75,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 100.0,
+                "unit": "мл",
+                "promo_product_id": "kaufland-2026w28-0011",
+                "est_price_bgn": 0.27,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Сол и черен пипер",
+                "quantity": 5.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.2,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нагрей фурната до 200°C. Почисти лавраку крилете и вътрешността, подсоли и подпипери отвътре и отвън.",
+              "Нарежи тиквичките на дебели кръгчета, доматите на плътни резени, лука на тънки слойове. Изцеди и нарежи лимона.",
+              "Намажи с олио дълга тава, разложи половината тиквички и домати. Сложи лавраку по средата, обкръжи с останалата тиквичка, домати, лук и маслини. Полей с олио, сок от лимон.",
+              "Печи 30-35 минути докато рибата е мека и кожата е с лек хрущав вид. Украси с пресен магданоз преди сервиране."
+            ],
+            "image_query": "roasted sea bass with zucchini tomatoes black olives",
+            "image_url": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vegetarian-4p",
+      "label": "Вегетарианско меню, 4 порции",
+      "type": "vegetarian",
+      "servings": 4,
+      "total_est_cost_bgn": 79.45,
+      "total_est_cost_eur": 40.62,
+      "days": [
+        {
+          "day": "понеделник",
+          "recipe": {
+            "title": "Печена зеленчукова мусака с бяло сирене",
+            "time_minutes": 60,
+            "est_cost_bgn": 11.41,
+            "est_cost_eur": 5.83,
+            "ingredients": [
+              {
+                "name": "Тиквички",
+                "quantity": 800.0,
+                "unit": "г",
+                "promo_product_id": "billa-2026w28-0046",
+                "est_price_bgn": 1.18,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Домати",
+                "quantity": 600.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0092",
+                "est_price_bgn": 1.16,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.54,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Чесън",
+                "quantity": 2.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 1.0,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Бяло сирене",
+                "quantity": 250.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 3.75,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Яйца",
+                "quantity": 3.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 1.35,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Масло краве",
+                "quantity": 40.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 1.3,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Млеко",
+                "quantity": 200.0,
+                "unit": "мл",
+                "promo_product_id": null,
+                "est_price_bgn": 0.65,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Брашно пшенично",
+                "quantity": 30.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.05,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол и черен пипер",
+                "quantity": 1.0,
+                "unit": "щипка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.2,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 60.0,
+                "unit": "мл",
+                "promo_product_id": null,
+                "est_price_bgn": 0.23,
+                "est_price_source": "base"
+              }
+            ],
+            "steps": [
+              "Нарежете тиквичките в тънки резени (5-7 мм). Соля и оставете за 10 минути да пуснат сок. Наредете ги на намаслено противче с малко олио и печете на 190°C 15 минути.",
+              "Подсушете доматите и ги нарежете по-ситно. Нарежете лука и чеснякa. Обсипете лука с малко олио в тенджера и ставьте краткo до размекване. Добавете доматите, чеснякa, сол и пипер. Варете 15 минути до обгъстяване.",
+              "В пюлпета разбийте яйцата с млякото и брашното. Добавете сыпаното сирене, сол и пипер. Смесете добре.",
+              "Слойте в тепсия по ред: доматенo-луковия сос, печените тиквички, сирене-яйчна смес. Повторете слойването.",
+              "Печете в предварително загрята фурна на 190°C за 30 минути до золотист цвят. Оставете да охладне 5 минути преди сервиране."
+            ],
+            "image_query": "baked zucchini moussaka with white cheese",
+            "image_url": null
+          }
+        },
+        {
+          "day": "вторник",
+          "recipe": {
+            "title": "Печени картофи със сметана, кашкавал и гъби",
+            "time_minutes": 45,
+            "est_cost_bgn": 7.77,
+            "est_cost_eur": 3.97,
+            "ingredients": [
+              {
+                "name": "Картофи български, преси",
+                "quantity": 1.2,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.91,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Гъби Кладница",
+                "quantity": 0.3,
+                "unit": "кг",
+                "promo_product_id": "lidl-2026w28-0498",
+                "est_price_bgn": 0.67,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Кашкавал от краве млеко",
+                "quantity": 0.25,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0627",
+                "est_price_bgn": 3.74,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Готварска сметана",
+                "quantity": 0.3,
+                "unit": "л",
+                "promo_product_id": null,
+                "est_price_bgn": 1.05,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 0.15,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.54,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Магданоз връзка",
+                "quantity": 0.5,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 0.75,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол",
+                "quantity": 5.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.01,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 2.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Картофите се миеше, смачкват на половинки и се редят в тава.",
+              "Гъбите се чистят, нарязват и се обжаряват кратко с маслото до золотист цвят.",
+              "Луковицата се нарязва ситно и се добавя към гъбите.",
+              "На картофите се разпределя смес от гъби, лук и сметана, посипват се с настъргания кашкавал.",
+              "Печат се в предварително загрята фурна на 200°C около 30-35 минути до румяност.",
+              "Преди сервирането се посипват със свежи магданозови листа."
+            ],
+            "image_query": "baked potatoes with mushrooms sour cream cheese",
+            "image_url": "https://live.staticflickr.com/4772/39774169265_3ecec2fda1_b.jpg"
+          }
+        },
+        {
+          "day": "сряда",
+          "recipe": {
+            "title": "Печени пипери с ориз, кашкавал и яйца",
+            "time_minutes": 45,
+            "est_cost_bgn": 5.95,
+            "est_cost_eur": 3.04,
+            "ingredients": [
+              {
+                "name": "Червени чушки",
+                "quantity": 4.0,
+                "unit": "бр",
+                "promo_product_id": "kaufland-2026w28-0106",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Ориз бисерен екстра",
+                "quantity": 200.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0276",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Кашкавал от краве млеко",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0627",
+                "est_price_bgn": 2.24,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Яйца",
+                "quantity": 4.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 1.8,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 1.0,
+                "unit": "бр",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Домати на клонка",
+                "quantity": 300.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0092",
+                "est_price_bgn": 0.58,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 100.0,
+                "unit": "мл",
+                "promo_product_id": null,
+                "est_price_bgn": 0.38,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 0.5,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Магданоз",
+                "quantity": 0.5,
+                "unit": "връзка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.75,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нарежете пиперите наполовина, махнете семената и поставете в печоли блюдо с дъното.",
+              "Сварете ориза в подсолена вода до полумек. Сцедете го добре.",
+              "Нарежете лука и домата, смесете с ориза, половина от кашкавала и щипка сол и пипер. Попълнете пиперите с тази смес.",
+              "Прекритете печолите с фолио и печете на 200°C за 25 минути.",
+              "Махнете фолиото, разбийте по едно яйце в центъра на всеки пипер, посипете с останалия кашкавал.",
+              "Вкарайте отново за 8-10 минути, докато яйцата се сварят на очите. Поръсете с пресен магданоз."
+            ],
+            "image_query": "roasted peppers with rice eggs and cheese bulgarian style",
+            "image_url": null
+          }
+        },
+        {
+          "day": "четвъртък",
+          "recipe": {
+            "title": "Спагети със сирене, лютеница и печени маслини",
+            "time_minutes": 25,
+            "est_cost_bgn": 3.1,
+            "est_cost_eur": 1.59,
+            "ingredients": [
+              {
+                "name": "Спагети",
+                "quantity": 400.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 2.0,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олинеза Лютеница традиционно фино сливна",
+                "quantity": 1.0,
+                "unit": "опаковка",
+                "promo_product_id": "kaufland-2026w28-0248",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Натурални маслини Супер Колосал",
+                "quantity": 1.0,
+                "unit": "опаковка",
+                "promo_product_id": "kaufland-2026w28-0151",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Елена Сир от краве мляко",
+                "quantity": 200.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0236",
+                "est_price_bgn": null,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Масло краве",
+                "quantity": 2.0,
+                "unit": "с.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.65,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Чесън",
+                "quantity": 2.0,
+                "unit": "зъбци",
+                "promo_product_id": null,
+                "est_price_bgn": 0.3,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 1.0,
+                "unit": "щипка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "щипка",
+                "promo_product_id": null,
+                "est_price_bgn": 0.05,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Заварявам вода в голямо съдче със сол и кипя спагетите според инструкциите на опаковката (около 9-10 минути).",
+              "Тежко нарязвам маслините и чесъна, пълнявам в малко съдче с разтопено краве масло — това е соусът ми.",
+              "Сипвам лютеницата в соса, разбърквам добре и оставям да се загрява на спокойна температура.",
+              "Когато спагетите са готови, сцеждам ги и прехвърлям в голяма чиния, поръсквам с натертото сирене.",
+              "Поливам всички со соса с лютеница и маслини, разбърквам нежно, поръсквам с черен пипер и сервирам топло."
+            ],
+            "image_query": "spaghetti with cheese, olives and roasted red peppers sauce",
+            "image_url": "https://live.staticflickr.com/1032/1174677511_c5b5f554f0_b.jpg"
+          }
+        },
+        {
+          "day": "петък",
+          "recipe": {
+            "title": "Яйца със сыр и манатарки с хлеб",
+            "time_minutes": 30,
+            "est_cost_bgn": 20.0,
+            "est_cost_eur": 10.23,
+            "ingredients": [
+              {
+                "name": "Яйца",
+                "quantity": 8.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 3.6,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Гъби печурки",
+                "quantity": 0.5,
+                "unit": "кг",
+                "promo_product_id": null,
+                "est_price_bgn": 3.5,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Кашкавал от краве млеко",
+                "quantity": 0.4,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0627",
+                "est_price_bgn": 5.98,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Кисело мляко",
+                "quantity": 200.0,
+                "unit": "мл",
+                "promo_product_id": null,
+                "est_price_bgn": 1.7,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.54,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Магданоз връзка",
+                "quantity": 1.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 1.5,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 0.5,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.2,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 3.0,
+                "unit": "с.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 1.14,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Хляб със семена",
+                "quantity": 400.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0196",
+                "est_price_bgn": 1.74,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нашинковайте лука и гъбите, запържете ги на масло до омекотяване",
+              "Разбийте яйцата в купа, добавете половин от натрошения кашкавал, сол и черен пипер",
+              "Прелейте яйцата върху гъбите и лука, разбъркайте нежно",
+              "Варете на среден огън 8-10 минути, докато яйцата не се сготвят, посипете с остатъка от кашкавала",
+              "Преложете в плосък съд, разстелете кисело мляко като облак отгоре, украсете с магданоз и подсолнуха семена от хляба",
+              "Подравайте топло със свежия хляб със семена"
+            ],
+            "image_query": "scrambled eggs with mushrooms and cheese bulgarian style",
+            "image_url": null
+          }
+        },
+        {
+          "day": "събота",
+          "recipe": {
+            "title": "Печена качамак с масло и кисело мляко",
+            "time_minutes": 45,
+            "est_cost_bgn": 13.09,
+            "est_cost_eur": 6.69,
+            "ingredients": [
+              {
+                "name": "Картофи български, преси",
+                "quantity": 1.2,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.91,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Кашкавал от краве млеко",
+                "quantity": 250.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0627",
+                "est_price_bgn": 3.74,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Масло краве 125 г",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 4.8,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Кисело мляко",
+                "quantity": 400.0,
+                "unit": "мл",
+                "promo_product_id": null,
+                "est_price_bgn": 1.7,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Яйца",
+                "quantity": 2.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 0.9,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.54,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.2,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 0.5,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.3,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Картофите се варят наполовина подварени (около 15 минути), след което се студят и пречистват.",
+              "Пречистените картофи се претопават с помощта на мас или със специално сито.",
+              "В топла тава се разтапя маслото, добавят се лука и пребиталите картофи, всичко се разбърква добре.",
+              "В сухе съд се разбиват яйцата, смесват с половината от кашкавала, солта и черния пипер, после се добавят към картофната смес.",
+              "Сместа се преливат в намазана с масло печна тава, посипва се с оставащия кашкавал и се пече на 200°C около 25 минути до порумяване.",
+              "Печеният качамак се сервира топъл със студено кисело мляко отстрани."
+            ],
+            "image_query": "baked potato cheese casserole with sour cream",
+            "image_url": "https://live.staticflickr.com/4069/4218693833_a4d910d60b_b.jpg"
+          }
+        },
+        {
+          "day": "неделя",
+          "recipe": {
+            "title": "Печена баница със сирене и спанак",
+            "time_minutes": 45,
+            "est_cost_bgn": 18.13,
+            "est_cost_eur": 9.27,
+            "ingredients": [
+              {
+                "name": "Точени кори",
+                "quantity": 1.0,
+                "unit": "опаковка",
+                "promo_product_id": "kaufland-2026w28-0661",
+                "est_price_bgn": 4.28,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Сирене от овче млеко",
+                "quantity": 0.4,
+                "unit": "кг",
+                "promo_product_id": null,
+                "est_price_bgn": 6.8,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Масло краве",
+                "quantity": 100.0,
+                "unit": "г",
+                "promo_product_id": "billa-2026w28-0005",
+                "est_price_bgn": 4.18,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Яйца",
+                "quantity": 3.0,
+                "unit": "бр",
+                "promo_product_id": null,
+                "est_price_bgn": 1.35,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Кисело мляко",
+                "quantity": 200.0,
+                "unit": "мл",
+                "promo_product_id": "billa-2026w28-0007",
+                "est_price_bgn": 1.27,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 0.5,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.15,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Сирене разтриване с черен пипер и сол. Смесване с раздробено кисело мляко и 2 яйца.",
+              "Маслото разтапяне и набазирване на точените кори един по един в намаслена тава.",
+              "Полагане на сировия прослой сирене между всеки слой кори.",
+              "Последния слой кори наслагване отгоре и всичкото намасляване хубаво.",
+              "Пълзането на един тиксало яйце разбита с вилица по повърхността.",
+              "Пекане в предварително загрята фурна (180°С) 35-40 минути до златист цвят."
+            ],
+            "image_query": "Bulgarian banitsa with cheese and spinach",
+            "image_url": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "budget-4p",
+      "label": "Бюджетно меню, 4 порции",
+      "type": "budget",
+      "servings": 4,
+      "total_est_cost_bgn": 83.8,
+      "total_est_cost_eur": 42.85,
+      "days": [
+        {
+          "day": "понеделник",
+          "recipe": {
+            "title": "Свинско месо с картофи и лютеница",
+            "time_minutes": 45,
+            "est_cost_bgn": 11.82,
+            "est_cost_eur": 6.04,
+            "ingredients": [
+              {
+                "name": "Свински бут без кост",
+                "quantity": 1.0,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0022",
+                "est_price_bgn": 5.26,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Картофи български",
+                "quantity": 1.0,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.76,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лютеница Хорцето",
+                "quantity": 1.0,
+                "unit": "опаковка",
+                "promo_product_id": "kaufland-2026w28-0168",
+                "est_price_bgn": 4.28,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 300.0,
+                "unit": "г",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 1.09,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 100.0,
+                "unit": "мл",
+                "promo_product_id": null,
+                "est_price_bgn": 0.38,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол",
+                "quantity": 5.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.01,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 2.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.04,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нарежете месото на куски с тегло около 250 г всяко. Накълцайте картофите на парчета и луковицата.",
+              "Загрейте олио в голям съд, подсолете месото и го обелете 5-7 минути до сиво.",
+              "Добавете нарязаното зеле, картофите и лютеницата. Размешайте добре.",
+              "Излейте 400 мл вода, поставете капак и варете на слаб огън около 30 минути, докато месото е мекано и картофите са омекнали.",
+              "Проверете сола и черния пипер, коригирайте по вкус.",
+              "Поднесете топло с прясна кълцана хляб."
+            ],
+            "image_query": "braised pork with potatoes and tomato sauce bulgarian",
+            "image_url": null
+          }
+        },
+        {
+          "day": "вторник",
+          "recipe": {
+            "title": "Пилешки дробчета със сладка царевица и ориз",
+            "time_minutes": 35,
+            "est_cost_bgn": 10.39,
+            "est_cost_eur": 5.31,
+            "ingredients": [
+              {
+                "name": "Пилешки дробчета",
+                "quantity": 1.2,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0666",
+                "est_price_bgn": 1.76,
                 "est_price_source": "promo"
               },
               {
                 "name": "Сладка царевица",
-                "quantity": 2.0,
+                "quantity": 4.0,
                 "unit": "бр",
                 "promo_product_id": "kaufland-2026w28-0060",
-                "est_price_bgn": 2.82,
+                "est_price_bgn": 5.64,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Ориз бисерен",
+                "quantity": 0.3,
+                "unit": "кг",
+                "promo_product_id": null,
+                "est_price_bgn": 1.05,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 0.3,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 1.09,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Чесън",
+                "quantity": 2.0,
+                "unit": "зъбец",
+                "promo_product_id": null,
+                "est_price_bgn": 0.4,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 0.08,
+                "unit": "л",
+                "promo_product_id": null,
+                "est_price_bgn": 0.3,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол",
+                "quantity": 1.0,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.05,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 0.5,
+                "unit": "ч.л.",
+                "promo_product_id": null,
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Нарежете лука на ситни кубчета, минцирайте чесъна. Загрейте олиото в голяма тиган и обелваме дробчетата 5-6 минути до зачервяване.",
+              "Добавете лука и чесъна, задушете 2 минути. Посолете, попеперете.",
+              "В тази междувременност варете ориза със солена вода (1 част ориз към 2 части вода) 15-18 минути до готовност.",
+              "Очистете царевицата и я нарежете на парчета. Добавете я към дробчетата, гответе още 10 минути.",
+              "Сервирайте дробчетата със царевица върху топло порционирано ориз."
+            ],
+            "image_query": "Bulgarian chicken offal with corn rice",
+            "image_url": null
+          }
+        },
+        {
+          "day": "сряда",
+          "recipe": {
+            "title": "Рибна чорба със скумрия и зеленчуци",
+            "time_minutes": 45,
+            "est_cost_bgn": 8.96,
+            "est_cost_eur": 4.58,
+            "ingredients": [
+              {
+                "name": "Скумрия",
+                "quantity": 0.8,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0468",
+                "est_price_bgn": 3.99,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Картофи български",
+                "quantity": 0.6,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0054",
+                "est_price_bgn": 0.46,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Лук жълт",
+                "quantity": 0.25,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0861",
+                "est_price_bgn": 0.91,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Домати на клонка",
+                "quantity": 0.4,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0092",
+                "est_price_bgn": 0.78,
+                "est_price_source": "promo"
+              },
+              {
+                "name": "Черни домати",
+                "quantity": 0.3,
+                "unit": "кг",
+                "promo_product_id": null,
+                "est_price_bgn": 0.7,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Магданоз",
+                "quantity": 1.0,
+                "unit": "връзка",
+                "promo_product_id": null,
+                "est_price_bgn": 1.5,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 0.15,
+                "unit": "л",
+                "promo_product_id": null,
+                "est_price_bgn": 0.57,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Сол",
+                "quantity": 5.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.01,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Черен пипер",
+                "quantity": 2.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.04,
+                "est_price_source": "model"
+              }
+            ],
+            "steps": [
+              "Очистете скумрията, нарежете на парчета, поддържане странични костици.",
+              "Нарежете картофите на кубчета, лука на ситно, доматите на дробни парчета.",
+              "Нагрейте олио в голям съд, запържете лука на прозрачност, добавете доматите и оставете да се размекчат.",
+              "Добавете картофите, залейте с 2 литра вода, варете до половин сготвяне на картофите (около 15 минути).",
+              "Подредете рибните парчета, варете още 10-12 минути докато са готови, посолете и поперете.",
+              "Отгоре струсайте с нарубено магданоз и сервирайте гореща."
+            ],
+            "image_query": "bulgarian fish soup with potatoes and tomatoes",
+            "image_url": null
+          }
+        },
+        {
+          "day": "четвъртък",
+          "recipe": {
+            "title": "Свинско филе с картофи, земел и сос",
+            "time_minutes": 35,
+            "est_cost_bgn": 13.68,
+            "est_cost_eur": 6.99,
+            "ingredients": [
+              {
+                "name": "Свинско филе жарено",
+                "quantity": 0.6,
+                "unit": "кг",
+                "promo_product_id": "kaufland-2026w28-0614",
+                "est_price_bgn": 11.72,
                 "est_price_source": "promo"
               },
               {
@@ -52,79 +1572,20 @@
                 "est_price_source": "promo"
               },
               {
-                "name": "Олио слънчогледово",
-                "quantity": 0.1,
-                "unit": "л",
-                "promo_product_id": null,
-                "est_price_bgn": 0.38,
-                "est_price_source": "base"
-              },
-              {
                 "name": "Сол",
-                "quantity": 0.01,
-                "unit": "кг",
+                "quantity": 0.5,
+                "unit": "ч.л.",
                 "promo_product_id": null,
-                "est_price_bgn": 0.01,
-                "est_price_source": "base"
+                "est_price_bgn": 0.1,
+                "est_price_source": "model"
               },
               {
                 "name": "Черен пипер",
-                "quantity": 0.002,
-                "unit": "кг",
+                "quantity": 0.25,
+                "unit": "ч.л.",
                 "promo_product_id": null,
-                "est_price_bgn": 0.04,
+                "est_price_bgn": 0.15,
                 "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нарежете картофите и лука кубчета. Нагрейте олиото в дълга тенджера.",
-              "Добавете картофите и лука, пържете 5-7 минути до леко омекчаване.",
-              "Добавете нарязания свински врат, приправете със сол и пипер, заливайте с малко вода.",
-              "Накрийте и пушете на слаб огън около 25-30 минути, докато месото се размекчи.",
-              "В последния 5 минути добавете царевицата, смесете и довършете готвенето на слаб огън.",
-              "Преместете в поднос и сервирайте топло за четири порции."
-            ]
-          }
-        },
-        {
-          "day": "вторник",
-          "recipe": {
-            "title": "Пилешки дробчета с гриб и лук",
-            "time_minutes": 35,
-            "est_cost_bgn": 4.65,
-            "est_cost_eur": 2.38,
-            "ingredients": [
-              {
-                "name": "Пилешки дробчета",
-                "quantity": 1.0,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0666",
-                "est_price_bgn": 1.47,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Гъби печурки",
-                "quantity": 0.4,
-                "unit": "кг",
-                "promo_product_id": "lidl-2026w28-0498",
-                "est_price_bgn": 0.9,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.09,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Картофи български",
-                "quantity": 0.8,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": 0.61,
-                "est_price_source": "promo"
               },
               {
                 "name": "Олио слънчогледово",
@@ -133,44 +1594,52 @@
                 "promo_product_id": null,
                 "est_price_bgn": 0.38,
                 "est_price_source": "base"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.2,
-                "est_price_source": "model"
               }
             ],
             "steps": [
-              "Почистете дробчетата и нарежете на парченца. Обелете картофите и нарежете на кубчета.",
-              "Нагрейте олио в голяма тава и обжарете луковицата до размеклось.",
-              "Добавете дробчетата и жарете 5-6 минути до промяна на цвета, разбърквайте постоянно.",
-              "Нарежете гъбите и ги добавете към дробчетата. Жарете 3-4 минути.",
-              "Добавете картофите, малко сол и пипер. Намалете огъня, прикрийте и гответе 15-18 минути до мекота на картофите, като периодично разбърквате.",
-              "Поднесете гарячо като основно ястие с прясна салата."
-            ]
+              "Нарежи картофите на кубчета и обпържи ги в гореща тава с олио, докато станат хрупкави",
+              "Нарежи филето на тънки парчета и обпържи отделно с нарязан лук до золотист цвят",
+              "Смешай месото и картофите, добави сол и черен пипер по вкус",
+              "Сервирай топло като нежно и лесно ястие с хрупкави картофи"
+            ],
+            "image_query": "Austrian style schnitzel with crispy potatoes and onions",
+            "image_url": null
           }
         },
         {
-          "day": "сряда",
+          "day": "петък",
           "recipe": {
-            "title": "Панирани пилешки шницел със свежа салата и печени картофи",
-            "time_minutes": 35,
-            "est_cost_bgn": 13.02,
-            "est_cost_eur": 6.66,
+            "title": "Паниран пилешки шницел с пържени картофи и салата",
+            "time_minutes": 45,
+            "est_cost_bgn": 21.03,
+            "est_cost_eur": 10.75,
             "ingredients": [
               {
                 "name": "Паниран пилешки шницел с картофи, земел и сос по избор",
-                "quantity": 2.0,
-                "unit": "опаковки",
+                "quantity": 4.0,
+                "unit": "опаковка",
                 "promo_product_id": "kaufland-2026w28-0020",
-                "est_price_bgn": 7.98,
+                "est_price_bgn": 15.96,
                 "est_price_source": "model"
               },
               {
-                "name": "Микс бейби салатки с едър ръколо",
+                "name": "Прески картофи",
+                "quantity": 0.5,
+                "unit": "кг",
+                "promo_product_id": null,
+                "est_price_bgn": 0.58,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Олио слънчогледово",
+                "quantity": 0.3,
+                "unit": "л",
+                "promo_product_id": null,
+                "est_price_bgn": 1.14,
+                "est_price_source": "base"
+              },
+              {
+                "name": "Микс бейби салатки с им едър ръколо",
                 "quantity": 1.0,
                 "unit": "опаковка",
                 "promo_product_id": "kaufland-2026w28-0058",
@@ -178,101 +1647,63 @@
                 "est_price_source": "model"
               },
               {
-                "name": "Домати на клонка",
-                "quantity": 0.4,
+                "name": "Лимони",
+                "quantity": 0.5,
                 "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0092",
-                "est_price_bgn": 0.78,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Краставици",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0055",
+                "promo_product_id": null,
                 "est_price_bgn": 0.97,
-                "est_price_source": "promo"
+                "est_price_source": "model"
               },
               {
-                "name": "Картофи български, преси",
-                "quantity": 0.6,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": 0.46,
-                "est_price_source": "promo"
+                "name": "Сол",
+                "quantity": 5.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.01,
+                "est_price_source": "base"
               },
               {
-                "name": "Олио слънчогледово",
+                "name": "Черен пипер",
                 "quantity": 2.0,
-                "unit": "с.л.",
+                "unit": "г",
                 "promo_product_id": null,
-                "est_price_bgn": 0.25,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Оцет",
-                "quantity": 1.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.15,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
+                "est_price_bgn": 0.04,
                 "est_price_source": "model"
               }
             ],
             "steps": [
-              "Загрей фурната до 200°С. Разстели картофите в тава, поръси с малко олио, сол и пипер. Печи 20-25 минути до хрупкавост.",
-              "През това време приготви салатата: нарежи помидвору и краставиците, добави микс салатките в голямо съдче.",
-              "За дресинга: смесай 3 с.л. олио със 1 с.л. оцет, щипка сол и пипер. Полей салатата.",
-              "Паниран шницелът готви по инструкциите на опаковката — обикновено 10-12 минути в тава с малко олио на средна температура, докато стане хрупкав и наесен.",
-              "Подредни на чинията: печен шницелът с гарнира, печени картофи отбоку и сочна салата. Сервирай горещо."
-            ]
+              "Разгрей фритюрницата или голям тиган с масло на 180°C. Картофите рядко нарежи на пръчици и обсуши с хартия.",
+              "Поставй пълният пакет с шницела в тигана и пържи 12-14 минути до золиста коричка, обръщайки наполовина.",
+              "В същото време поставй картофите в кипящото масло и пържи 8-10 минути до мекота и светлозеленост.",
+              "Салатата слагай в чиния, сръш с лимонов сок и сол. Шницелът идва вече с сос, затова достатъчно е леко сал и черен пипер.",
+              "Слагай шницела в чиния, добави картофите отстрани и салатата. Сервирай топло."
+            ],
+            "image_query": "breaded chicken schnitzel with fried potatoes and fresh salad",
+            "image_url": null
           }
         },
         {
-          "day": "четвъртък",
+          "day": "събота",
           "recipe": {
-            "title": "Свежа рибна юфка със скумрия и зеленчуци",
+            "title": "Кълцана наденица със сладка царевица, картофи и томатен сос",
             "time_minutes": 35,
-            "est_cost_bgn": 10.76,
-            "est_cost_eur": 5.5,
+            "est_cost_bgn": 10.6,
+            "est_cost_eur": 5.42,
             "ingredients": [
               {
-                "name": "PRIMOFISH Скумрия",
-                "quantity": 0.8,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0468",
-                "est_price_bgn": 3.99,
-                "est_price_source": "promo"
+                "name": "Кълцана наденица с картофи, земел и сос по избор",
+                "quantity": 2.0,
+                "unit": "опаковка",
+                "promo_product_id": "kaufland-2026w28-0057",
+                "est_price_bgn": 6.96,
+                "est_price_source": "model"
               },
               {
                 "name": "Картофи български, преси",
-                "quantity": 0.6,
+                "quantity": 0.8,
                 "unit": "кг",
                 "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": 0.46,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Домати на клонка",
-                "quantity": 0.5,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0092",
-                "est_price_bgn": 0.97,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.09,
+                "est_price_bgn": 0.61,
                 "est_price_source": "promo"
               },
               {
@@ -284,596 +1715,6 @@
                 "est_price_source": "promo"
               },
               {
-                "name": "Лимони",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0094",
-                "est_price_bgn": 0.58,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Магданоз връзка",
-                "quantity": 1.0,
-                "unit": "бр",
-                "promo_product_id": null,
-                "est_price_bgn": 1.5,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Оцет",
-                "quantity": 0.05,
-                "unit": "л",
-                "promo_product_id": null,
-                "est_price_bgn": 0.08,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Олио слънчогледово",
-                "quantity": 0.1,
-                "unit": "л",
-                "promo_product_id": null,
-                "est_price_bgn": 0.38,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 5.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 0.3,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Почисти скумрията, отстрани вътрешностите и нарязай на порционни парчета. Посоли и опипери.",
-              "Нареди картофите на дебели резенки в дълбока тенджера, добави нарязания лук и половин саралия домати.",
-              "Положи рибата върху зеленчуците, добави кукуруз зърнца и нарязани домати. Поръси с магданоз.",
-              "Полей със смесица от оцет, олио и малко вода. Капак и тушене на среден огън 20-25 минути.",
-              "Гарнирай със лимонови резенки и свежо магданоз. Сервирай топло."
-            ]
-          }
-        },
-        {
-          "day": "петък",
-          "recipe": {
-            "title": "Телешка кайма със сухозамразени каймени чушки и гарнир от нежна царевица",
-            "time_minutes": 35,
-            "est_cost_bgn": 9.47,
-            "est_cost_eur": 4.84,
-            "ingredients": [
-              {
-                "name": "Кайма Принцеса охладена",
-                "quantity": 2.0,
-                "unit": "опаковка",
-                "promo_product_id": "billa-2026w28-0056",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сладка царевица",
-                "quantity": 2.0,
-                "unit": "бр",
-                "promo_product_id": "kaufland-2026w28-0060",
-                "est_price_bgn": 2.82,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.5,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.81,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Доматено пюре",
-                "quantity": 1.5,
-                "unit": "бр",
-                "promo_product_id": null,
-                "est_price_bgn": 3.75,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Чесън",
-                "quantity": 3.0,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.6,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Олио слънчогледово",
-                "quantity": 50.0,
-                "unit": "мл",
-                "promo_product_id": null,
-                "est_price_bgn": 0.19,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Сол",
-                "quantity": 1.0,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черен пипер",
-                "quantity": 0.5,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.2,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нарежете лука на ситно. Загрейте олиото в голяма тиган и запържете лука до меко, 2-3 минути.",
-              "Добавете каймата Принцеса, разделете с лъжица и гответе докато се побелее, около 5 минути. Слейте излишния сок.",
-              "Добавете доматено пюре, чесън, сол и черен пипер. Варете на слаб огън 8-10 минути, размесвайки редовно.",
-              "Тъй като цяла царевица готвя отделно: вкипятете вода в гърнела, добавете царевиците и варете 6-7 минути докато омекнат.",
-              "Сложете каймената смес в сервизни чиниии, подредете варената царевица отстрани. Сервирайте топло."
-            ]
-          }
-        },
-        {
-          "day": "събота",
-          "recipe": {
-            "title": "Пуйка със сладко-пикантен соус и печени зеленчуци",
-            "time_minutes": 50,
-            "est_cost_bgn": 7.12,
-            "est_cost_eur": 3.64,
-            "ingredients": [
-              {
-                "name": "Пилешки дробчета",
-                "quantity": 0.8,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0666",
-                "est_price_bgn": 1.18,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Червени чушки",
-                "quantity": 0.6,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0106",
-                "est_price_bgn": 2.69,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Тиквички",
-                "quantity": 0.5,
-                "unit": "кг",
-                "promo_product_id": "billa-2026w28-0046",
-                "est_price_bgn": 0.73,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 200.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 0.72,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Чесън",
-                "quantity": 3.0,
-                "unit": "зъбъра",
-                "promo_product_id": null,
-                "est_price_bgn": 0.3,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Лютеница",
-                "quantity": 0.3,
-                "unit": "л",
-                "promo_product_id": "kaufland-2026w28-0168",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Мед",
-                "quantity": 1.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.8,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Оцет",
-                "quantity": 0.5,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Олио слънчогледово",
-                "quantity": 2.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.45,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.15,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нарежи чушките и тиквичките на средни парченца, лука на резени.",
-              "Загрей олиото в голяма тигана, запържи дробчетата до златист цвят, отстрани.",
-              "В същата тигана запържи луковите резени и чесъна, добави лютеницата, меда и оцета - готви 2 мин.",
-              "Върни дробчетата, добави чушките и тиквичките, разбъркай добре, покрий и готви на среден огън 25-30 мин.",
-              "Провери дали месото е готино и зеленчуците мягки, приправи със сол и черен пипер по вкус.",
-              "Сервирай гарячо със хляб или картофи."
-            ]
-          }
-        },
-        {
-          "day": "неделя",
-          "recipe": {
-            "title": "Върховна Салата от Куриен салам и Каша кашкавал",
-            "time_minutes": 20,
-            "est_cost_bgn": 15.55,
-            "est_cost_eur": 7.95,
-            "ingredients": [
-              {
-                "name": "ОРЕХИТЕ Салам Луканков",
-                "quantity": 200.0,
-                "unit": "г",
-                "promo_product_id": "billa-2026w28-0019",
-                "est_price_bgn": 1.23,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Каша Кашкавал натурален",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0841",
-                "est_price_bgn": 8.78,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Микс бейби салатки с им едър ръколо",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0058",
-                "est_price_bgn": 2.33,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черни маслини Колосал",
-                "quantity": 150.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0664",
-                "est_price_bgn": 0.99,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лимон",
-                "quantity": 0.5,
-                "unit": "бр",
-                "promo_product_id": "lidl-2026w28-0471",
-                "est_price_bgn": 0.82,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Масло маслиново",
-                "quantity": 3.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 1.2,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щепа",
-                "promo_product_id": null,
-                "est_price_bgn": 0.2,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нарежете саламa на тънки филийки, а кашкавала на малки кубчета",
-              "Положете свежата салата в голяма купа като основа",
-              "Добавете саламa, кашкавала и маслините",
-              "Полейте с пресен лимонов сок и маслиново олио, посолете и поберете с черен пипер",
-              "Разбъркайте внимателно и сервирайте охладена",
-              "Можете да добавите нарязани краставици или домати ако желаете"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "vegetarian-4p",
-      "label": "Вегетарианско меню, 4 порции",
-      "type": "vegetarian",
-      "servings": 4,
-      "total_est_cost_bgn": 94.75,
-      "total_est_cost_eur": 48.44,
-      "days": [
-        {
-          "day": "понеделник",
-          "recipe": {
-            "title": "Пъпешева салата с топено сирене и маслини",
-            "time_minutes": 20,
-            "est_cost_bgn": 12.34,
-            "est_cost_eur": 6.31,
-            "ingredients": [
-              {
-                "name": "Пъпеш делікатесен",
-                "quantity": 1.0,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0854",
-                "est_price_bgn": 2.52,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Топено сирене със солети",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0647",
-                "est_price_bgn": 3.99,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черни маслини Каламата без костилка",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0657",
-                "est_price_bgn": 2.63,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.2,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 0.72,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Магданоз връзка",
-                "quantity": 1.0,
-                "unit": "бр",
-                "promo_product_id": null,
-                "est_price_bgn": 1.5,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Оцет",
-                "quantity": 2.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.3,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Олио слънчогледово",
-                "quantity": 2.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.48,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол",
-                "quantity": 1.0,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черен пипер",
-                "quantity": 0.5,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нарежи пъпеша на парченца, премахвайки семките",
-              "Ситно нарежи лука и го посипи със сол да омекне 3-4 минути",
-              "Нарежи маслините и измелчи магданоза",
-              "Приготви дресинг: смесени оцет, олио, черен пипер и щипка сол",
-              "Събери салатата в голямо съдче: пъпеш, лук, маслини, магданоз",
-              "Полей с дресинга и меко преместни",
-              "Дели топеното сирене в малки парченца върху салатата и сервирай хладено"
-            ]
-          }
-        },
-        {
-          "day": "вторник",
-          "recipe": {
-            "title": "Печена царевица с лютеница и кашкавал",
-            "time_minutes": 35,
-            "est_cost_bgn": 14.33,
-            "est_cost_eur": 7.33,
-            "ingredients": [
-              {
-                "name": "Сладка царевица",
-                "quantity": 4.0,
-                "unit": "бр",
-                "promo_product_id": "kaufland-2026w28-0060",
-                "est_price_bgn": 5.64,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лютеница Горнотракийска",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "billa-2026w28-0022",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Кашкавал от краве млеко",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0627",
-                "est_price_bgn": 4.49,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Масло краве",
-                "quantity": 1.0,
-                "unit": "бр",
-                "promo_product_id": null,
-                "est_price_bgn": 4.0,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Очистете царевицата, отстранете листата и паяка. Измийте добре.",
-              "Сложете царевицата в кипяла слана вода и варете 15-18 минути до мекост.",
-              "Извадете царевицата, осушете я и намажете със масло.",
-              "Намажете всяка царевица с лютеница и посипете с наситнен кашкавал.",
-              "Печете в предварително загрята фурна при 200°С за 8-10 минути, докато кашкавалът се стопи.",
-              "Сервирайте топла, украсена със черен пипер и морска сол."
-            ]
-          }
-        },
-        {
-          "day": "сряда",
-          "recipe": {
-            "title": "Печени чушки с ориз и яйца",
-            "time_minutes": 45,
-            "est_cost_bgn": 23.11,
-            "est_cost_eur": 11.82,
-            "ingredients": [
-              {
-                "name": "Червени чушки",
-                "quantity": 4.0,
-                "unit": "бр",
-                "promo_product_id": "kaufland-2026w28-0106",
-                "est_price_bgn": 17.92,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Ориз бисерен",
-                "quantity": 250.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0276",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Яйца",
-                "quantity": 4.0,
-                "unit": "бр",
-                "promo_product_id": null,
-                "est_price_bgn": 1.8,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Кашкавал от краве мляко",
-                "quantity": 150.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0627",
-                "est_price_bgn": 2.24,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лютеница",
-                "quantity": 200.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0168",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Олио слънчогледово",
-                "quantity": 3.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.95,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.2,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Печете чушките на 220°C за 20-25 минути до размекване и леко почерняване",
-              "Гответе ориза в подсолена вода 15 минути до готовност",
-              "Охладете леко чушките и премахнете семките, запазвайки плътта",
-              "Пълнете чушките с топъл ориз, смесен с лютеница и натрошения кашкавал",
-              "В малка тава разбийте яйцата с олио и гответе на лека мивица, намазвайки върху пълнените чушки в последните 3-4 минути",
-              "Поднесете с остатъка от лютеницата отстрани"
-            ]
-          }
-        },
-        {
-          "day": "четвъртък",
-          "recipe": {
-            "title": "Запечени тиквички с картофи, яйца и сирене",
-            "time_minutes": 45,
-            "est_cost_bgn": 7.97,
-            "est_cost_eur": 4.07,
-            "ingredients": [
-              {
-                "name": "Тиквички",
-                "quantity": 0.8,
-                "unit": "кг",
-                "promo_product_id": "billa-2026w28-0046",
-                "est_price_bgn": 1.18,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Картофи български, преси",
-                "quantity": 0.6,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": 0.46,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Яйца",
-                "quantity": 6.0,
-                "unit": "бр",
-                "promo_product_id": null,
-                "est_price_bgn": 2.7,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Краве сирене от деликатесната витрина",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": null,
-                "est_price_bgn": 1.64,
-                "est_price_source": "model"
-              },
-              {
                 "name": "Домати на клонка",
                 "quantity": 0.5,
                 "unit": "кг",
@@ -882,19 +1723,19 @@
                 "est_price_source": "promo"
               },
               {
-                "name": "Лук жълт",
-                "quantity": 0.15,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 0.54,
-                "est_price_source": "promo"
+                "name": "Лук",
+                "quantity": 150.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.3,
+                "est_price_source": "base"
               },
               {
-                "name": "Масло слънчогледово",
-                "quantity": 0.1,
-                "unit": "л",
+                "name": "Олио слънчогледово",
+                "quantity": 2.0,
+                "unit": "с.л.",
                 "promo_product_id": null,
-                "est_price_bgn": 0.38,
+                "est_price_bgn": 0.25,
                 "est_price_source": "model"
               },
               {
@@ -907,304 +1748,24 @@
               }
             ],
             "steps": [
-              "Нарежете тиквичките и картофите на тънки кръгчета. Нарежете лука ситно.",
-              "Маслете тава и наредете редица картофи, после слой тиквички, лук и парченца домати.",
-              "Повторете слоевете до края. Посолете и попипирете.",
-              "Разбийте яйцата в купа, добавете сирене (наскребано), добре разбъркайте.",
-              "Излейте яйчено-сирене сместа равномерно по тавата.",
-              "Печете при 200°C около 35-40 минути, докато яйцата се свържат и верхът се заруменява.",
-              "Оставете 5 минути, преди да нарежете на порции."
-            ]
-          }
-        },
-        {
-          "day": "петък",
-          "recipe": {
-            "title": "Печени домати със сирене и ориз",
-            "time_minutes": 45,
-            "est_cost_bgn": 3.8,
-            "est_cost_eur": 1.94,
-            "ingredients": [
-              {
-                "name": "Домати на клонка",
-                "quantity": 8.0,
-                "unit": "бр",
-                "promo_product_id": "kaufland-2026w28-0092",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Булгарче Кашкавал мляко",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0231",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "IZZI Ориз бисерен екстра",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0276",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Яйца",
-                "quantity": 4.0,
-                "unit": "бр",
-                "promo_product_id": null,
-                "est_price_bgn": 1.8,
-                "est_price_source": "base"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.09,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Масло слънчогледово",
-                "quantity": 0.15,
-                "unit": "л",
-                "promo_product_id": "kaufland-2026w28-0011",
-                "est_price_bgn": 0.41,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.5,
-                "est_price_source": "model"
-              }
+              "Картофите се режат на куски и варят в подсолена вода до полусирови.",
+              "Лукът се нарязва ситно, наскладва се в олио и се подусмазва.",
+              "Домати се скубат, смесват с лука и варят 10 минути.",
+              "В томатния сос се добавят варени картофи и наденицата (разварена предварително 5 минути).",
+              "Царевицата се отварва и се добавя в ястието 3-4 минути преди края.",
+              "Всичко се приправя със сол и черен пипер по вкус, варим общо 15-20 минути."
             ],
-            "steps": [
-              "Измий доматите и отреши горния им край, скубни семената в малко количество",
-              "Свари ориза според упътванията на опаковката, съсипи го в купа",
-              "Нарежи лука ситно и го обжари в олио до золотист цвят, добави към ориза",
-              "Разбий яйцата, смесй ги с орлляна половина кашкавал (нарязан на парченца) и вече хладен ориз, солй и преченй по вкус",
-              "Напълни доматите с рисова смес, поставй ги в намаслено печене, посипй останалата част от кашкавала отгоре",
-              "Печей в предварително затопела фурна на 180°C около 30 минути до като доматите станат меки и кашкавалът се разтопи"
-            ]
-          }
-        },
-        {
-          "day": "събота",
-          "recipe": {
-            "title": "Печена полента с манатарки и топено сирене",
-            "time_minutes": 45,
-            "est_cost_bgn": 13.76,
-            "est_cost_eur": 7.04,
-            "ingredients": [
-              {
-                "name": "Полента (царевично брашно)",
-                "quantity": 250.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 2.8,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Българска диня",
-                "quantity": 400.0,
-                "unit": "г",
-                "promo_product_id": "lidl-2026w28-0467",
-                "est_price_bgn": 0.23,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Български гъби Кладница",
-                "quantity": 300.0,
-                "unit": "г",
-                "promo_product_id": "lidl-2026w28-0498",
-                "est_price_bgn": 0.68,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Бяло зеле",
-                "quantity": 200.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0052",
-                "est_price_bgn": 0.22,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Топено сирене със солети",
-                "quantity": 200.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0647",
-                "est_price_bgn": 1.99,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Вълчев Крема сирене",
-                "quantity": 125.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0234",
-                "est_price_bgn": 1.66,
-                "est_price_source": "model"
-              },
-              {
-                "name": "BILLA ГРАДИНИ Пресни картофи",
-                "quantity": 300.0,
-                "unit": "г",
-                "promo_product_id": "billa-2026w28-0001",
-                "est_price_bgn": 0.35,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Черни маслини Колосал",
-                "quantity": 150.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0664",
-                "est_price_bgn": 0.99,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 150.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 0.54,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "植物 олио",
-                "quantity": 100.0,
-                "unit": "мл",
-                "promo_product_id": null,
-                "est_price_bgn": 3.8,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 5.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 0.5,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Полентата варим в 1 л подсолена вода, размесвайки постоянно докато загъсне (15-20 минути). Разстиламе я на маслено намазана тава и оставяме да охлане.",
-              "Гъбите нарязваме, лука нарязваме ситно и ги задушаваме в олио докато омекнат. Добавяме нарязаното зеле, малко сол и черен пипер. Намираме около 10 минути.",
-              "Печат полентата по 180°C около 15 минути, докато се зарумени леко отдолу.",
-              "Върху печената полента разпределяме гъбешката смес, топеното сирене нарязано на кубчета, крема сирене и маслини. Завършваме с печене при 200°C още 8-10 минути докато сиренето се топи."
-            ]
+            "image_query": "sausage with corn potatoes and tomato sauce",
+            "image_url": "https://live.staticflickr.com/5175/5489097379_6d6fa8c6d7_b.jpg"
           }
         },
         {
           "day": "неделя",
           "recipe": {
-            "title": "Паста с броколи, топено сирене и маслини",
-            "time_minutes": 30,
-            "est_cost_bgn": 19.44,
-            "est_cost_eur": 9.94,
-            "ingredients": [
-              {
-                "name": "макаронени изделия",
-                "quantity": 400.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 4.0,
-                "est_price_source": "model"
-              },
-              {
-                "name": "броколи свеж",
-                "quantity": 500.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 3.5,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Топено сирене със солети",
-                "quantity": 2.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0647",
-                "est_price_bgn": 7.98,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черни маслини Мамут",
-                "quantity": 150.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0665",
-                "est_price_bgn": 1.05,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "лук жълт",
-                "quantity": 1.0,
-                "unit": "бр",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.81,
-                "est_price_source": "model"
-              },
-              {
-                "name": "чесън",
-                "quantity": 2.0,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.3,
-                "est_price_source": "model"
-              },
-              {
-                "name": "олио слънчогледово",
-                "quantity": 3.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.6,
-                "est_price_source": "model"
-              },
-              {
-                "name": "сол",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              },
-              {
-                "name": "черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Сварете макаронените изделия в подсолена вода до состояние al dente, след това процедете.",
-              "Нарежете броколи на малки букети и сварете в подсолена вода 3-4 минути, след това процедете.",
-              "В голяма тиган разгорещете маслото и обжарете нарязания лук и смачкания чесън до ароматност.",
-              "Добавете топеното сирене и маслините, перемешайте добре до хомогенна консистенция.",
-              "Добавете вареното броколи и макаронените изделия, смесете нежно, оправете със сол и черен пипер.",
-              "Отделете в чинии и сервирайте топло."
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "budget-4p",
-      "label": "Бюджетно меню, 4 порции",
-      "type": "budget",
-      "servings": 4,
-      "total_est_cost_bgn": 57.55,
-      "total_est_cost_eur": 29.42,
-      "days": [
-        {
-          "day": "понеделник",
-          "recipe": {
-            "title": "Пиле с картофи и лук на тава",
-            "time_minutes": 45,
-            "est_cost_bgn": 7.23,
-            "est_cost_eur": 3.7,
+            "title": "Печена пилешка с картофи и праз лук",
+            "time_minutes": 50,
+            "est_cost_bgn": 7.32,
+            "est_cost_eur": 3.74,
             "ingredients": [
               {
                 "name": "Пилешко бутче с кожа, маринован",
@@ -1215,19 +1776,19 @@
                 "est_price_source": "promo"
               },
               {
-                "name": "Картофи български, преси",
-                "quantity": 1.0,
+                "name": "Картофи българска преси",
+                "quantity": 0.8,
                 "unit": "кг",
                 "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": 0.76,
+                "est_price_bgn": 0.61,
                 "est_price_source": "promo"
               },
               {
                 "name": "Лук жълт",
-                "quantity": 0.4,
+                "quantity": 0.3,
                 "unit": "кг",
                 "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.45,
+                "est_price_bgn": 1.09,
                 "est_price_source": "promo"
               },
               {
@@ -1239,477 +1800,830 @@
                 "est_price_source": "base"
               },
               {
-                "name": "Сол и черен пипер",
+                "name": "Сол",
                 "quantity": 5.0,
                 "unit": "г",
                 "promo_product_id": null,
-                "est_price_bgn": 0.2,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нарежи картофите на дебели клинчета, а лука на пръстени",
-              "Разпредели картофите и лука в намаслена тава, поръсени със сол и пипер",
-              "Положи пилешките бутчета върху зеленчуците, поръсени със сол и пипер",
-              "Облей всичко с малко олио и печи при 200°C около 40 минути до золотист цвят"
-            ]
-          }
-        },
-        {
-          "day": "вторник",
-          "recipe": {
-            "title": "Свинска каша с картофи и лютеница",
-            "time_minutes": 45,
-            "est_cost_bgn": 11.49,
-            "est_cost_eur": 5.87,
-            "ingredients": [
-              {
-                "name": "Свински врат нарязан",
-                "quantity": 0.6,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0595",
-                "est_price_bgn": 5.03,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Картофи български",
-                "quantity": 0.8,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": 0.61,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лютеница избрани видове",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0168",
-                "est_price_bgn": 4.28,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.09,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Вода",
-                "quantity": 1.0,
-                "unit": "л",
-                "promo_product_id": null,
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Масло слънчогледово",
-                "quantity": 2.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.38,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нарежете свинския врат на средни парчета и го побелите на топло масло в голямо съдче.",
-              "Добавете нарязания лук и обърнете всичко добре до получаване на приятна кафява боя.",
-              "Влейте водата, затворете със капак и оставете да варя на слаб огън около 25-30 минути.",
-              "Добавете нарязаните картофи кубчета и варете още 15 минути до омекотяване.",
-              "Смесете в лютеницата и варете още 5 минути. Поправете със сол и пипер."
-            ]
-          }
-        },
-        {
-          "day": "сряда",
-          "recipe": {
-            "title": "Рибна супа с пюре",
-            "time_minutes": 45,
-            "est_cost_bgn": 7.85,
-            "est_cost_eur": 4.01,
-            "ingredients": [
-              {
-                "name": "PRIMOFISH Скумрия",
-                "quantity": 1.0,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0468",
-                "est_price_bgn": 4.99,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Картофи български, преси",
-                "quantity": 0.8,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": 0.61,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.09,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Домати на клонка",
-                "quantity": 0.6,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0092",
-                "est_price_bgn": 1.16,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Сол",
-                "quantity": 1.0,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черен пипер",
-                "quantity": 0.5,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Вода",
-                "quantity": 2.0,
-                "unit": "л",
-                "promo_product_id": null,
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Очистете и нарежете скумрията на парчета. Поставете в гърне с студена вода и варете на силен огън, докато заври, след това намалете огъня.",
-              "Нарежете картофите на кубчета и добавете в супата след 10 минути варене.",
-              "Нарубете лука и домата, добавете ги към супата с малко сол и черен пипер.",
-              "Варете още 20-25 минути, докато картофите станат меки. Снимете костите на скумрията.",
-              "Захапете горещо с хляб. Просто, питателна и бюджетна рибна супа."
-            ]
-          }
-        },
-        {
-          "day": "четвъртък",
-          "recipe": {
-            "title": "Свинско филе на пан с черни маслини и лютеница",
-            "time_minutes": 35,
-            "est_cost_bgn": 10.05,
-            "est_cost_eur": 5.14,
-            "ingredients": [
-              {
-                "name": "Свинско филе варено-пушено",
-                "quantity": 0.6,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0613",
-                "est_price_bgn": 6.09,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Черни маслини Колосал",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0664",
-                "est_price_bgn": 1.99,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лютеница Горнотракийска",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "billa-2026w28-0022",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 0.3,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 1.09,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Масло слънчогледово",
-                "quantity": 0.15,
-                "unit": "л",
-                "promo_product_id": null,
-                "est_price_bgn": 0.57,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Черен пипер",
-                "quantity": 0.005,
-                "unit": "кг",
-                "promo_product_id": null,
-                "est_price_bgn": 0.3,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол",
-                "quantity": 0.01,
-                "unit": "кг",
-                "promo_product_id": null,
                 "est_price_bgn": 0.01,
                 "est_price_source": "base"
-              }
-            ],
-            "steps": [
-              "Нарежете лука на половинки и го обезводнете в загрята тава с малко масло 3-4 минути.",
-              "Нарежете филето на попарчета и го добавете до лука, пържете на средна температура 12-14 минути докато получи хубав цвят.",
-              "Добавете маслините и лютеницата, разбъркайте добре.",
-              "Варете под капак 8-10 минути докато ароматите се слеят, поправете със сол и черен пипер по вкус.",
-              "Преложете в порционни чинии и сервирайте гореща."
-            ]
-          }
-        },
-        {
-          "day": "петък",
-          "recipe": {
-            "title": "Свински щръклец с ориз и карамелизирано зеле",
-            "time_minutes": 45,
-            "est_cost_bgn": 6.47,
-            "est_cost_eur": 3.31,
-            "ingredients": [
-              {
-                "name": "Свински врат без кост, нарязан на порции",
-                "quantity": 0.8,
-                "unit": "кг",
-                "promo_product_id": "kaufland-2026w28-0022",
-                "est_price_bgn": 4.21,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Ориз бисерен",
-                "quantity": 250.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0276",
-                "est_price_bgn": 0.73,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Бяло зеле, нарязано на ленти",
-                "quantity": 400.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 0.43,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Лук жълт, нарязан на полумесеци",
-                "quantity": 200.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 0.72,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Масло слънчогледово",
-                "quantity": 60.0,
-                "unit": "мл",
-                "promo_product_id": null,
-                "est_price_bgn": 0.23,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Морска сол и черен пипер",
-                "quantity": 3.0,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.15,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Вода за ориза",
-                "quantity": 500.0,
-                "unit": "мл",
-                "promo_product_id": null,
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Варим ориза в подсолена вода за 18-20 минути, докато се разварява",
-              "Свинския врат го поласваме със сол и черен пипер от двете страни",
-              "В мока с гореща олио запържаваме месото до кръст - по 4-5 минути от страна",
-              "Отстраняваме месото и в същото олио запържаваме лука за 2 минути, добавяме зелето",
-              "Карамелизираме зелето с лука 8-10 минути, размесвайки често, до мекото",
-              "Върнваме месото в мока, покриваме с капак и пушим 10 минути до готовност",
-              "Сервираме месото върху полумесец ориз със карамелизирано зеле отранум"
-            ]
-          }
-        },
-        {
-          "day": "събота",
-          "recipe": {
-            "title": "Телешка кайма с макарони и доматен сос",
-            "time_minutes": 35,
-            "est_cost_bgn": 13.98,
-            "est_cost_eur": 7.15,
-            "ingredients": [
-              {
-                "name": "Кайма Принцеса охладена",
-                "quantity": 2.0,
-                "unit": "опаковка",
-                "promo_product_id": "billa-2026w28-0056",
-                "est_price_bgn": 5.04,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Макаронени изделия",
-                "quantity": 400.0,
-                "unit": "г",
-                "promo_product_id": null,
-                "est_price_bgn": 2.0,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Домати на клонка",
-                "quantity": 600.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0092",
-                "est_price_bgn": 1.16,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Лук жълт",
-                "quantity": 200.0,
-                "unit": "г",
-                "promo_product_id": "kaufland-2026w28-0861",
-                "est_price_bgn": 0.72,
-                "est_price_source": "promo"
-              },
-              {
-                "name": "Чесън",
-                "quantity": 3.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.3,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Олинеза Лютеница традиционно фино сливна",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0248",
-                "est_price_bgn": 4.28,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Олио слънчогледово",
-                "quantity": 3.0,
-                "unit": "с.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.38,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Сол",
-                "quantity": 1.0,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.05,
-                "est_price_source": "model"
               },
               {
                 "name": "Черен пипер",
+                "quantity": 2.0,
+                "unit": "г",
+                "promo_product_id": null,
+                "est_price_bgn": 0.04,
+                "est_price_source": "model"
+              },
+              {
+                "name": "Магданоз връзка",
                 "quantity": 0.5,
-                "unit": "ч.л.",
-                "promo_product_id": null,
-                "est_price_bgn": 0.05,
-                "est_price_source": "model"
-              }
-            ],
-            "steps": [
-              "Нагрей олиото в голяма тава и запържи нарязания лук до меко.",
-              "Добави чесъна, запържи 30 секунди, после добави кайма и разбивай да се изварят на високо пламък 5-6 минути.",
-              "Разваля лютеницата в каймата, добави нарязаните домати и вари 8-10 минути на среден пламък.",
-              "Посоли и поспиц по вкус, намали пламъка и остави да кипи 5 минути.",
-              "В междувремето вари макаронены в соленa вода според инструкциите, процеди.",
-              "Сложи макаронены в съсa, бърз хоп, разделй на 4 порции в чинии."
-            ]
-          }
-        },
-        {
-          "day": "неделя",
-          "recipe": {
-            "title": "Пушена сьомга с печени картофи и микс салата",
-            "time_minutes": 25,
-            "est_cost_bgn": 0.48,
-            "est_cost_eur": 0.25,
-            "ingredients": [
-              {
-                "name": "Pushena syomga",
-                "quantity": 0.4,
-                "unit": "kg",
-                "promo_product_id": "kaufland-2026w28-0838",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Свежи картофи",
-                "quantity": 0.8,
-                "unit": "kg",
-                "promo_product_id": "kaufland-2026w28-0054",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Микс бейби салатки с рукола",
-                "quantity": 1.0,
-                "unit": "опаковка",
-                "promo_product_id": "kaufland-2026w28-0058",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Лимон",
-                "quantity": 1.0,
                 "unit": "бр",
-                "promo_product_id": "kaufland-2026w28-0094",
-                "est_price_bgn": null,
-                "est_price_source": "model"
-              },
-              {
-                "name": "Олио слънчогледово",
-                "quantity": 0.1,
-                "unit": "л",
                 "promo_product_id": null,
-                "est_price_bgn": 0.38,
+                "est_price_bgn": 0.75,
                 "est_price_source": "base"
-              },
-              {
-                "name": "Сол и черен пипер",
-                "quantity": 1.0,
-                "unit": "щипка",
-                "promo_product_id": null,
-                "est_price_bgn": 0.1,
-                "est_price_source": "model"
               }
             ],
             "steps": [
-              "Нарежи картофите на дебели парчета, сложи ги на тава със сол и олио. Пръсни черен пипер и печеш на 200°С за 20-25 минути.",
-              "Междувременно отваряй опаковката с пушена сьомга и я нарязай на парчета.",
-              "Подготви микс салатката в купа, цушни я с лимонов сок и малко олио.",
-              "Когато картофите са готови и с добар цвят, сервирай всяко място с печени картофи, парче пушена сьомга и микс салата отстрани."
-            ]
+              "Нарежете картофите на клинчета и лука на пръстени. Подредете в тава със слънчогледово олио.",
+              "Поставете маринованото пилешко бутче отгоре на картофите и лука.",
+              "Посолете и пипертете щедро всичко. Поръсете с магданоз.",
+              "Печете в предварително затопла фурна на 200°C за 35-40 минути, докато месото е готино и сочно."
+            ],
+            "image_query": "roasted chicken with potatoes and onions",
+            "image_url": "https://live.staticflickr.com/2427/5757430109_4ca79dcf56_b.jpg"
           }
         }
       ]
+    }
+  ],
+  "extra_recipes": [
+    {
+      "title": "Печена филийска свиня с кайсии и прошут",
+      "time_minutes": 50,
+      "est_cost_bgn": 32.16,
+      "est_cost_eur": 16.44,
+      "ingredients": [
+        {
+          "name": "Филе Елена от свинско контрафиле сухо 30 дни",
+          "quantity": 0.8,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0027",
+          "est_price_bgn": 18.76,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Прошуто Селекшън Дулано",
+          "quantity": 2.0,
+          "unit": "опаковка",
+          "promo_product_id": "lidl-2026w28-0502",
+          "est_price_bgn": 7.78,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Кайсии",
+          "quantity": 0.5,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0053",
+          "est_price_bgn": 1.42,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Картофи български, преси",
+          "quantity": 1.2,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0054",
+          "est_price_bgn": 0.91,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Червени чушки",
+          "quantity": 0.4,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0106",
+          "est_price_bgn": 1.79,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Лук жълт",
+          "quantity": 0.25,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0861",
+          "est_price_bgn": 0.91,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "олио слънчогледово",
+          "quantity": 0.15,
+          "unit": "л",
+          "promo_product_id": null,
+          "est_price_bgn": 0.57,
+          "est_price_source": "base"
+        },
+        {
+          "name": "сол",
+          "quantity": 0.01,
+          "unit": "кг",
+          "promo_product_id": null,
+          "est_price_bgn": 0.01,
+          "est_price_source": "base"
+        },
+        {
+          "name": "черен пипер",
+          "quantity": 0.003,
+          "unit": "кг",
+          "promo_product_id": null,
+          "est_price_bgn": 0.01,
+          "est_price_source": "model"
+        }
+      ],
+      "steps": [
+        "Нарежете филето на дебели парчета (около 4-5 см), разровете всяко парче хоризонтално и напълнете със стрип прошут и 2-3 половинки кайсия. Затворете с моден шпиговки или дървени щипки.",
+        "Подредете нарязаните картофи, чушка и лук в печатна форма, приберете със сол, пипер и малко олио.",
+        "Поставете пълнените парчета свинско месо над зеленчуците, поръсете с оставалото олио и сол.",
+        "Печете на 200°С за 40-45 минути, докато месото е нежно и картофите меки. На половината на времето полейте с собствения мясен сок.",
+        "Сервирайте топло, като украсите със свежи кайсии, ако останат."
+      ],
+      "image_query": "roasted pork tenderloin stuffed with prosciutto and apricots with potatoes",
+      "image_url": null
+    },
+    {
+      "title": "Печени пипери със сирене, кашкавал и яйца в доматен сос",
+      "time_minutes": 45,
+      "est_cost_bgn": 7.35,
+      "est_cost_eur": 3.76,
+      "ingredients": [
+        {
+          "name": "Червени чушки",
+          "quantity": 4.0,
+          "unit": "бр",
+          "promo_product_id": "kaufland-2026w28-0106",
+          "est_price_bgn": null,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Яйца",
+          "quantity": 4.0,
+          "unit": "бр",
+          "promo_product_id": null,
+          "est_price_bgn": 1.8,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Кашкавал от краве млеко",
+          "quantity": 150.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0627",
+          "est_price_bgn": 2.24,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Бяло сирене",
+          "quantity": 100.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 1.5,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Домати консерва",
+          "quantity": 400.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 1.2,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Лук жълт",
+          "quantity": 1.0,
+          "unit": "бр",
+          "promo_product_id": "kaufland-2026w28-0861",
+          "est_price_bgn": null,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Чесън",
+          "quantity": 2.0,
+          "unit": "зъб",
+          "promo_product_id": null,
+          "est_price_bgn": 0.16,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Олио слънчогледово",
+          "quantity": 80.0,
+          "unit": "мл",
+          "promo_product_id": null,
+          "est_price_bgn": 0.3,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Сол",
+          "quantity": 1.0,
+          "unit": "щипка",
+          "promo_product_id": null,
+          "est_price_bgn": 0.05,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Черен пипер",
+          "quantity": 0.5,
+          "unit": "ч.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.1,
+          "est_price_source": "model"
+        }
+      ],
+      "steps": [
+        "Пиприте почисти, премахни семката и разрежи ги на две части дължинално",
+        "В тенджера загрей олио, спържи нарязания лук и чесън до меко",
+        "Добави консервирани домати с техния сос, солта и черния пипер, варeй 10 минути",
+        "Редица пиперите кожа надолу в намаслено съд, напълни със томатен сос",
+        "Разбери яйцата, смеси с кашкавала и сиренето, вили сместа в центъра на всеки пипер",
+        "Печи при 200°C 25-30 минути, докато яйцата се свържат и сиренето се стопи"
+      ],
+      "image_query": "baked peppers with egg and cheese in tomato sauce",
+      "image_url": "https://live.staticflickr.com/3192/3109006255_60eb72f75d_b.jpg"
+    },
+    {
+      "title": "Пилешка супа с макарони и гъби",
+      "time_minutes": 35,
+      "est_cost_bgn": 6.29,
+      "est_cost_eur": 3.22,
+      "ingredients": [
+        {
+          "name": "Пилешко бутче с кожа",
+          "quantity": 0.6,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0593",
+          "est_price_bgn": 2.22,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Гъби печурки",
+          "quantity": 0.3,
+          "unit": "кг",
+          "promo_product_id": null,
+          "est_price_bgn": 2.1,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Макарони",
+          "quantity": 0.25,
+          "unit": "кг",
+          "promo_product_id": null,
+          "est_price_bgn": 0.5,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Лук жълт",
+          "quantity": 0.15,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0861",
+          "est_price_bgn": 0.54,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Картофи",
+          "quantity": 0.4,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0054",
+          "est_price_bgn": 0.3,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Сол",
+          "quantity": 1.0,
+          "unit": "ч.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.1,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Черен пипер",
+          "quantity": 0.5,
+          "unit": "ч.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.15,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Магданоз връзка",
+          "quantity": 0.25,
+          "unit": "бр",
+          "promo_product_id": null,
+          "est_price_bgn": 0.38,
+          "est_price_source": "base"
+        }
+      ],
+      "steps": [
+        "Разрежи пилешкото на части, измий и полож в голям гювец с 2 литра студена вода. Докърти с луков резен, син и половина картофи.",
+        "Вари на среден огън 25-30 минути до мекост на месото. Отстрани пяната на повърхността.",
+        "Нарежи останалите картофи на дребни кубчета, чисти и реди гъбите. Вхвърли в пиърата.",
+        "Варай още 8-10 минути. Добави макаронените изделия и варай 6-8 минути докато мекнат.",
+        "Поправи със сол и черен пипер по вкус. Сипи в чашите, тури магданоз отгоре и сервирай гарячо."
+      ],
+      "image_query": "Bulgarian chicken mushroom pasta soup",
+      "image_url": null
+    },
+    {
+      "title": "Печена скумрия със сухозаквасени маслини и картофи",
+      "time_minutes": 45,
+      "est_cost_bgn": 15.2,
+      "est_cost_eur": 7.77,
+      "ingredients": [
+        {
+          "name": "PRIMOFISH Скумрия",
+          "quantity": 1.2,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0468",
+          "est_price_bgn": 5.99,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Картофи български, преси",
+          "quantity": 0.8,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0054",
+          "est_price_bgn": 0.61,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Черни маслини Мамут",
+          "quantity": 0.3,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0665",
+          "est_price_bgn": 2.11,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Жълт лук",
+          "quantity": 0.3,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0861",
+          "est_price_bgn": 1.09,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Лимон",
+          "quantity": 2.0,
+          "unit": "бр",
+          "promo_product_id": "kaufland-2026w28-0094",
+          "est_price_bgn": 3.88,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Масло слънчогледово",
+          "quantity": 0.15,
+          "unit": "л",
+          "promo_product_id": null,
+          "est_price_bgn": 0.57,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Черен пипер и сол",
+          "quantity": 1.0,
+          "unit": "щипка",
+          "promo_product_id": null,
+          "est_price_bgn": 0.2,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Магданоз връзка",
+          "quantity": 0.5,
+          "unit": "бр",
+          "promo_product_id": null,
+          "est_price_bgn": 0.75,
+          "est_price_source": "base"
+        }
+      ],
+      "steps": [
+        "Почисти скумрията, отстрани гърба и във вътрешността. Наброй картофите с хартия.",
+        "Нареди картофите в печене с мазнина. Сьруши скумрията върху картофите, солй и полей с лимонов сок.",
+        "Разпредели лука и сухозаквасените маслини около рибата. Полей с масло.",
+        "Печи при 200°C за 35-40 минути до zlatna корa на рибата и меко варени картофи.",
+        "Украси с магданоз и сервирай горещо със свежия лимон на страната."
+      ],
+      "image_query": "grilled mackerel with olives and potatoes",
+      "image_url": "https://live.staticflickr.com/7678/17207742189_74b0135cfa_b.jpg"
+    },
+    {
+      "title": "Печена сладка царевица с кашкавал, яйца и тиквички",
+      "time_minutes": 35,
+      "est_cost_bgn": 14.77,
+      "est_cost_eur": 7.55,
+      "ingredients": [
+        {
+          "name": "Сладка царевица",
+          "quantity": 4.0,
+          "unit": "бр",
+          "promo_product_id": "kaufland-2026w28-0060",
+          "est_price_bgn": 5.64,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Кашкавал от краве млеко",
+          "quantity": 250.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0627",
+          "est_price_bgn": 3.74,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Яйца",
+          "quantity": 4.0,
+          "unit": "бр",
+          "promo_product_id": null,
+          "est_price_bgn": 1.8,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Тиквички",
+          "quantity": 500.0,
+          "unit": "г",
+          "promo_product_id": "billa-2026w28-0046",
+          "est_price_bgn": 0.73,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Масло краве",
+          "quantity": 80.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 2.56,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Сол",
+          "quantity": 1.0,
+          "unit": "ч.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.1,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Черен пипер",
+          "quantity": 0.5,
+          "unit": "ч.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.2,
+          "est_price_source": "model"
+        }
+      ],
+      "steps": [
+        "Сладката царевица очистваме и нарязваме по дължина на две половини. Тиквичките нарязваме на тънки филийки.",
+        "В голяма печена тава разстиламе маслото, подреждаме царевицата и тиквичките, солим и приправяме.",
+        "Печем на 200°C около 20 минути, докато царевицата и тиквичките омекнат.",
+        "Раскриваме царевицата, посипаме с настържан кашкавал, правим малка дупка в центъра и счупваме яйце във всяка половина.",
+        "Печем още 8-10 минути, докато яйцата са готови по желание, а кашкавалът е разтопен и золист."
+      ],
+      "image_query": "baked corn with melted cheese and egg",
+      "image_url": "https://live.staticflickr.com/4110/5019163719_9342269cdf_b.jpg"
+    },
+    {
+      "title": "Печени картофи със свинско месо, лютеница и топено сирене",
+      "time_minutes": 45,
+      "est_cost_bgn": 16.26,
+      "est_cost_eur": 8.31,
+      "ingredients": [
+        {
+          "name": "Свински бут без кост",
+          "quantity": 1.0,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0022",
+          "est_price_bgn": 5.26,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Картофи български",
+          "quantity": 1.2,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0054",
+          "est_price_bgn": 0.91,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "DERONI Лютеница евросмяна Горнотракийска",
+          "quantity": 1.0,
+          "unit": "опаковка",
+          "promo_product_id": "billa-2026w28-0022",
+          "est_price_bgn": 4.48,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Топено сирене със солети",
+          "quantity": 1.0,
+          "unit": "опаковка",
+          "promo_product_id": "kaufland-2026w28-0647",
+          "est_price_bgn": 3.99,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Лук жълт",
+          "quantity": 0.3,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0861",
+          "est_price_bgn": 1.09,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Черен пипер",
+          "quantity": 1.0,
+          "unit": "щипка",
+          "promo_product_id": null,
+          "est_price_bgn": 0.1,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Сол",
+          "quantity": 1.0,
+          "unit": "щипка",
+          "promo_product_id": null,
+          "est_price_bgn": 0.05,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Олио слънчогледово",
+          "quantity": 2.0,
+          "unit": "с.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.38,
+          "est_price_source": "model"
+        }
+      ],
+      "steps": [
+        "Нарежете картофите на половинки, като оставите кожицата. Подредете ги в пекла, поръсете със сол, черен пипер и лютеница.",
+        "Нарежете свинското месо на подходящи парчета, разпределете около картофите. Нарязаният лук разсипете отгоре.",
+        "Завалцайте с олио и печете при 200°C около 35-40 минути, докато картофите размекнат.",
+        "Когато яс готово, разпределете парчетата топено сирене отгоре и го оставете още 2-3 минути в печката до разтапяне. Сервирайте топло."
+      ],
+      "image_query": "roasted potatoes with pork meat, melted cheese and lyutenitsa",
+      "image_url": null
+    },
+    {
+      "title": "Печена риба щука с праз лук, гъби и кашкавал",
+      "time_minutes": 35,
+      "est_cost_bgn": 11.75,
+      "est_cost_eur": 6.01,
+      "ingredients": [
+        {
+          "name": "Атлантическа мерлуза филе",
+          "quantity": 0.8,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0673",
+          "est_price_bgn": 5.14,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Праз лук",
+          "quantity": 300.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 0.6,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Български гъби Кладница",
+          "quantity": 0.3,
+          "unit": "кг",
+          "promo_product_id": "lidl-2026w28-0498",
+          "est_price_bgn": 0.67,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Кашкавал от краве млеко",
+          "quantity": 200.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0627",
+          "est_price_bgn": 2.99,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Масло маслиново",
+          "quantity": 0.08,
+          "unit": "л",
+          "promo_product_id": null,
+          "est_price_bgn": 1.3,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Лимон",
+          "quantity": 0.5,
+          "unit": "бр",
+          "promo_product_id": null,
+          "est_price_bgn": 1.0,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Сол",
+          "quantity": 5.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 0.01,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Черен пипер",
+          "quantity": 2.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 0.04,
+          "est_price_source": "model"
+        }
+      ],
+      "steps": [
+        "Почистете прелюта филенцата и ги редите в намаслена плитка печица.",
+        "Пецете прелюта лук и наситнете гъбите, разпръснете ги над рибата.",
+        "Полейте с малко зехтин, сок от лимон, сол и черен пипер.",
+        "Печете при 200°C за 15-18 минути до полупроготвеност.",
+        "Покрийте наситнения кашкавал отгоре и печете още 8-10 минути до благород золот цвят.",
+        "Сервирайте топло със свежа селска салата или пържени картофи."
+      ],
+      "image_query": "baked sea fish with mushrooms, leeks and melted cheese",
+      "image_url": null
+    },
+    {
+      "title": "Печена зеленчукова торта с кашкавал и яйца",
+      "time_minutes": 55,
+      "est_cost_bgn": 20.84,
+      "est_cost_eur": 10.66,
+      "ingredients": [
+        {
+          "name": "Картофи български, преси",
+          "quantity": 1.0,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0054",
+          "est_price_bgn": 0.76,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Тиквички",
+          "quantity": 500.0,
+          "unit": "г",
+          "promo_product_id": "billa-2026w28-0046",
+          "est_price_bgn": 0.73,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Червени чушки",
+          "quantity": 400.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0106",
+          "est_price_bgn": 1.79,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Доматено пюре",
+          "quantity": 2.0,
+          "unit": "бр",
+          "promo_product_id": null,
+          "est_price_bgn": 5.0,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Кашкавал от краве млеко",
+          "quantity": 300.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0627",
+          "est_price_bgn": 4.49,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Яйца",
+          "quantity": 6.0,
+          "unit": "бр",
+          "promo_product_id": null,
+          "est_price_bgn": 2.7,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Сметана готварска",
+          "quantity": 200.0,
+          "unit": "мл",
+          "promo_product_id": null,
+          "est_price_bgn": 1.75,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Лук жълт",
+          "quantity": 200.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0861",
+          "est_price_bgn": 0.72,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Чесън",
+          "quantity": 2.0,
+          "unit": "с.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.5,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Масло краве",
+          "quantity": 50.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 2.0,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Сол",
+          "quantity": 1.0,
+          "unit": "ч.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.1,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Черен пипер",
+          "quantity": 0.5,
+          "unit": "ч.л.",
+          "promo_product_id": null,
+          "est_price_bgn": 0.3,
+          "est_price_source": "model"
+        }
+      ],
+      "steps": [
+        "Нарежете картофите, тиквичките и чушките на тънки кръгове. Обелете и нарежете лука на ситно.",
+        "Разпочнете лука на масло в тава, добавете чесъна, печете 2 минути. Добавете домати и печете още 3 минути.",
+        "В огнеупорна форма редувайте слоеве: картофи, чушки, тиквички, доматена смес. Поръсете със сол и черен пипер. Повторете до края на зеленчуците.",
+        "Взбийте яйцата със сметаната и половината кашкавал. Излейте сместа равномерно по зеленчуците.",
+        "Посипете останалия кашкавал на върха. Печете в предварително загрята фурна при 180°C за 40 минути до золист цвят."
+      ],
+      "image_query": "layered vegetable casserole with cheese and egg custard baked dish",
+      "image_url": null
+    },
+    {
+      "title": "Печена кайма със сухозаквасени гъби, картофи и кашкавал",
+      "time_minutes": 50,
+      "est_cost_bgn": 10.84,
+      "est_cost_eur": 5.54,
+      "ingredients": [
+        {
+          "name": "Кайма Принцеса охладена",
+          "quantity": 1.0,
+          "unit": "опаковка",
+          "promo_product_id": "billa-2026w28-0056",
+          "est_price_bgn": 2.52,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Картофи български, преси",
+          "quantity": 1.2,
+          "unit": "кг",
+          "promo_product_id": "kaufland-2026w28-0054",
+          "est_price_bgn": 0.91,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Гъби печурки консервирани",
+          "quantity": 300.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 2.1,
+          "est_price_source": "model"
+        },
+        {
+          "name": "Кашкавал от краве мляко",
+          "quantity": 250.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0627",
+          "est_price_bgn": 3.74,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Лук жълт",
+          "quantity": 300.0,
+          "unit": "г",
+          "promo_product_id": "kaufland-2026w28-0861",
+          "est_price_bgn": 1.09,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Чесън",
+          "quantity": 20.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 0.16,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Олио слънчогледово",
+          "quantity": 100.0,
+          "unit": "мл",
+          "promo_product_id": "kaufland-2026w28-0011",
+          "est_price_bgn": 0.27,
+          "est_price_source": "promo"
+        },
+        {
+          "name": "Сол",
+          "quantity": 5.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 0.01,
+          "est_price_source": "base"
+        },
+        {
+          "name": "Черен пипер",
+          "quantity": 2.0,
+          "unit": "г",
+          "promo_product_id": null,
+          "est_price_bgn": 0.04,
+          "est_price_source": "model"
+        }
+      ],
+      "steps": [
+        "Очисти картофите, нареж ги на кубчета и сложи в печена тава, поръси с сол, пипер и малко олио.",
+        "В голяма тенджера загрей олието, добави нарязания лук и чесън, запържи до мекота.",
+        "Добави кайма и запържи на силен огън, разбивайки кълчетата, докато побелее.",
+        "Добави отцедените консервирани гъби, намаляй огъня и остави за 5-7 минути.",
+        "Пресипи кайма със гъбите върху картофите, разпредели равномерно.",
+        "Покрий с нарязан кашкавал и печи при 200°C за 25-30 минути до золистост."
+      ],
+      "image_query": "baked minced meat with mushrooms potatoes and cheese",
+      "image_url": null
     }
   ]
 }
